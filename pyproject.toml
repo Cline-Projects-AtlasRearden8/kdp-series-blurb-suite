@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kdp-series-blurb-suite"
+version = "0.1.0"
+description = "Python CLI that checks book series descriptions for consistent hook voice, age-appropriate keywords, character count limits, and markdown/HTML formatting"
+requires-python = ">=3.9"
+license = "MIT"
+readme = "README.md"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+]
+
+[project.scripts]
+kdp-check = "kdp_series_blurb_checker.cli:main"
